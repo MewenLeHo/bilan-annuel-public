@@ -1,4 +1,6 @@
-# 🧾 Bilan individuel 2024
+---
+title: 🧾 Bilan individuel 2024
+---
 
 ## 📊 Résumé chiffré
 
