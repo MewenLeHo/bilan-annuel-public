@@ -267,7 +267,6 @@ J'ai accompagné **11 collègues** débutants ou récemment arrivés sur les suj
     - [leur page LinkedIn](https://www.linkedin.com/posts/media-queries-et-pr%C3%A9f%C3%A9rences-utilisateur-share-7535624647715778561-UN03)
     - [leur fil Mastodon](https://social.a11y.fr/@access42/117744135146372437)
 
-
 - **Participation à la création des supports de restitution Incontournables**  
 **Objectif :** Réalisation de supports communs pour les restitutions des incontournables en français et en anglais.  
 **Contexte :** Amélioration de nos procédures internes.  
