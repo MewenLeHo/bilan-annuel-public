@@ -65,8 +65,7 @@ L'année 2026 a été marquée par une **forte intensité**, avec une implicatio
 - **WCAG & RGAA : points communs et différences (1h)**  
   → Avec Anthony pour la Communauté A11y DSF  
   → 1 session (total : **1h**)  
-  → [Partage dans la communauté "Ecodesign and Accessibility" par Isabelle Simon-Pernelle]
-  (https://engage.cloud.microsoft/main/threads/eyJfdHlwZSI6IlRocmVhZCIsImlkIjoiMzgyNDYwNjY2Nzc2NzgwOSJ9?trk_copy_link=V2_HTML)
+  → [Partage dans la communauté "Ecodesign and Accessibility" par Isabelle Simon-Pernelle](https://engage.cloud.microsoft/main/threads/eyJfdHlwZSI6IlRocmVhZCIsImlkIjoiMzgyNDYwNjY2Nzc2NzgwOSJ9?trk_copy_link=V2_HTML)
 
 - **Retours sur la certification Opquast (1h)**  
   → Pour la Communauté A11y DSF  
@@ -79,7 +78,7 @@ Les stagiaires repartent avec des réflexes concrets ; certains deviennent relai
 
 ---
 
-## 🔎 Activité d'audit (préa-audits, déclarations, relectures, relectures partielles)
+## 🔎 Activité d'audit (pré-audits, déclarations, relectures, relectures partielles)
 
 ### Pré-audits (basés sur les Incontournables) : 24
 
