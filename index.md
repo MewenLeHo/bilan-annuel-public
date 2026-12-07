@@ -254,18 +254,19 @@ J'ai accompagné **11 collègues** débutants ou récemment arrivés sur les suj
       - 🇫🇷 [Version FR](https://a11y-guidelines.orange.com/fr/articles/fenetres-modales/)  
       - 🇬🇧 [Version EN](https://a11y-guidelines.orange.com/en/articles/modal-dialogs/)  
 
-  [![Un excellent article - Accéder au post d'Améziane Allioui sur LinkedIn](img/excellent-article-media-queries.png)](https://lnkd.in/p/eS__v9Jp)  
+  [![Un excellent article - Accéder au post d'Améziane Allioui sur LinkedIn](assets/img/excellent-article-media-queries.png)](https://lnkd.in/p/eS__v9Jp)  
 
-  ![](img/modales-a42-mastodon.png)
-
-    Article sur les media queries cité par Access42 sur :
-    - [leur page LinkedIn](https://www.linkedin.com/posts/media-queries-et-pr%C3%A9f%C3%A9rences-utilisateur-share-7535624647715778561-UN03)
-    - [leur fil Mastodon](https://social.a11y.fr/@access42/117744135146372437)
+  ![](assets/img/modales-a42-mastodon.png)
 
   Article sur les modales cité par Access42 sur :
     - [leur page LinkedIn](https://lnkd.in/p/eVnNSzGY)
     - [leur fil Mastodon](https://social.a11y.fr/@access42/117664862804052054)
     - [leur newsletter de décembre 2026](https://us14.campaign-archive.com/?u=f6945296e776470ff6e227738&id=39cb81c8d4)
+
+    Article sur les media queries cité par Access42 sur :
+    - [leur page LinkedIn](https://www.linkedin.com/posts/media-queries-et-pr%C3%A9f%C3%A9rences-utilisateur-share-7535624647715778561-UN03)
+    - [leur fil Mastodon](https://social.a11y.fr/@access42/117744135146372437)
+
 
 - **Participation à la création des supports de restitution Incontournables**  
 **Objectif :** Réalisation de supports communs pour les restitutions des incontournables en français et en anglais.  
@@ -409,8 +410,8 @@ Ces projets participent à la diffusion de bonnes pratiques en accessibilité nu
 ## 🏅 Annexe – Récompenses obtenues
 
 - Récompense décernée par **Orange Wholesale** pour la qualité des audits et formations réalisés pour leur entité en 2025 :  
-![](img/mail-caramel-wholesale.png)  
-![](img/caramels-wholesale.jpg)  
+![](assets/img/mail-caramel-wholesale.png)  
+![](assets/img/caramels-wholesale.jpg)  
 
 ---
 
